@@ -17,11 +17,11 @@
     "format": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@biomejs/biome": "2.6.11",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@types/node": "^20.19.43",
     "esbuild": "0.28.2",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "yaml": "2.9.1",
     "zod": "4.6.7"
   },
